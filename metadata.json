@@ -1,0 +1,6 @@
+{
+  "name": "AXIORA X",
+  "description": "AXIORA X builds outcome-driven digital systems that solve real operational and growth problems for businesses, schools, and institutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
